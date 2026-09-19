@@ -1,0 +1,152 @@
+[
+  {
+    "slug": "virtue",
+    "name": "Virtue & Character",
+    "description": "The nature of moral excellence, arête, human flourishing (eudaimonia), and ethical character."
+  },
+  {
+    "slug": "epistemology",
+    "name": "Epistemology & Truth",
+    "description": "The investigation of knowledge, belief, justification, skepticism, and the criteria of truth."
+  },
+  {
+    "slug": "metaphysics",
+    "name": "Metaphysics & Reality",
+    "description": "Fundamental questions concerning Being, ontology, substances, time, space, and ultimate reality."
+  },
+  {
+    "slug": "free-will-determinism",
+    "name": "Free Will & Determinism",
+    "description": "The conflict between human agency, moral responsibility, and causal determinism."
+  },
+  {
+    "slug": "death-mortality",
+    "name": "Death & Mortality",
+    "description": "Philosophical reflections on the inevitability of death, finitude, grief, and impermanence."
+  },
+  {
+    "slug": "freedom-liberty",
+    "name": "Freedom & Liberty",
+    "description": "Negative vs. positive freedom, political autonomy, civil rights, and existential choice."
+  },
+  {
+    "slug": "reason-rationality",
+    "name": "Reason & Rationality",
+    "description": "The nature of logic, argumentation, cognitive faculties, and limits of rational inquiry."
+  },
+  {
+    "slug": "morality-ethics",
+    "name": "Morality & Duty",
+    "description": "The foundations of right and wrong, deontology, virtue, consequentialism, and meta-ethics."
+  },
+  {
+    "slug": "justice-fairness",
+    "name": "Justice & Law",
+    "description": "Distributive, retributive, and social justice; the nature of law, rights, and equality."
+  },
+  {
+    "slug": "consciousness-mind",
+    "name": "Consciousness & Mind",
+    "description": "The mind-body problem, qualia, personal identity, mental states, and intentionality."
+  },
+  {
+    "slug": "meaning-purpose",
+    "name": "Meaning & Purpose",
+    "description": "The search for meaning in human existence, teleology, nihilism, and the absurd."
+  },
+  {
+    "slug": "suffering-adversity",
+    "name": "Suffering & Adversity",
+    "description": "The problem of pain, emotional resilience, tragic wisdom, and the endurance of hardship."
+  },
+  {
+    "slug": "nature-cosmos",
+    "name": "Nature & Cosmos",
+    "description": "The natural order, cosmology, environmental philosophy, and humanity's place in nature."
+  },
+  {
+    "slug": "language-meaning",
+    "name": "Language & Communication",
+    "description": "The philosophy of language, meaning, reference, semiotics, speech acts, and translation."
+  },
+  {
+    "slug": "aesthetics-beauty",
+    "name": "Aesthetics & Beauty",
+    "description": "The philosophy of art, taste, beauty, the sublime, creativity, and aesthetic judgment."
+  },
+  {
+    "slug": "political-power",
+    "name": "Political Power & Authority",
+    "description": "Legitimate governance, sovereignty, tyranny, statecraft, hegemony, and civil obedience."
+  },
+  {
+    "slug": "time-impermanence",
+    "name": "Time & Impermanence",
+    "description": "The ontology of time, the eternal now, memory, passage, and transience."
+  },
+  {
+    "slug": "friendship-love",
+    "name": "Love & Friendship",
+    "description": "Eros, philia, agape; intimacy, communion, human bonds, and ethical devotion."
+  },
+  {
+    "slug": "happiness-eudaimonia",
+    "name": "Happiness & Well-being",
+    "description": "Eudaimonia, tranquility (ataraxia), contentment, psychological flourishing, and pleasure."
+  },
+  {
+    "slug": "faith-divine",
+    "name": "Faith & The Divine",
+    "description": "Philosophy of religion, proofs of God, divine nature, the problem of evil, and mysticism."
+  },
+  {
+    "slug": "doubt-skepticism",
+    "name": "Doubt & Skepticism",
+    "description": "Cartesian doubt, perceptual fallibility, philosophical perplexity (aporia), and critical inquiry."
+  },
+  {
+    "slug": "the-absurd",
+    "name": "The Absurd & Rebellion",
+    "description": "The confrontation between human longing for meaning and the silent, indifferent universe."
+  },
+  {
+    "slug": "power-domination",
+    "name": "Power & Subjugation",
+    "description": "The will to power, disciplinary power, surveillance, ideological apparatuses, and resistance."
+  },
+  {
+    "slug": "alienation-solitude",
+    "name": "Alienation & Solitude",
+    "description": "Social estrangement, productive solitude, existential isolation, and the modern self."
+  },
+  {
+    "slug": "desire-pleasure",
+    "name": "Desire & Pleasure",
+    "description": "Hedonism, the cycle of craving, stoic restraint, asceticism, and instinctual drives."
+  },
+  {
+    "slug": "self-identity",
+    "name": "The Self & Identity",
+    "description": "Personal identity, non-self (anatta), the social self, ego, and the introspective 'I'."
+  },
+  {
+    "slug": "strife-war",
+    "name": "Strife & Conflict",
+    "description": "Warfare, dialectical opposition, struggle as creator, pacifism, and conflict resolution."
+  },
+  {
+    "slug": "technology-progress",
+    "name": "Technology & Science",
+    "description": "The mechanization of life, artificial intelligence, scientific paradigms, and ethical frontiers."
+  },
+  {
+    "slug": "duty-civic-virtue",
+    "name": "Civic Virtue & Community",
+    "description": "The citizen's responsibility, common good, polis, republicanism, and democratic participation."
+  },
+  {
+    "slug": "wisdom-folly",
+    "name": "Wisdom & Self-Knowledge",
+    "description": "The Socratic recognition of ignorance, phronesis (practical wisdom), and intellectual humility."
+  }
+]

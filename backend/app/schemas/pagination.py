@@ -1,6 +1,6 @@
 from typing import Generic, TypeVar
 
-from pydantic import BaseModel
+from pydantic import BaseModel, ConfigDict
 
 
 T = TypeVar("T")
@@ -21,10 +21,14 @@ class PaginationMeta(BaseModel):
 
 
 class Page(BaseModel, Generic[T]):
+    model_config = ConfigDict(arbitrary_types_allowed=True)
+
     items: list[T]
     total: int
 
 
 class PaginatedResponse(BaseModel, Generic[T]):
+    model_config = ConfigDict(arbitrary_types_allowed=True)
+
     items: list[T]
     pagination: PaginationMeta

@@ -1,0 +1,347 @@
+[
+  {
+    "slug": "allegory-of-the-cave",
+    "title": "The Allegory of the Cave",
+    "description": "Plato's famous metaphor in Republic Book VII: prisoners chained inside a cave perceive shadows as reality, representing the unenlightened state before philosophical education turns them to the true light of the Forms."
+  },
+  {
+    "slug": "theory-of-forms",
+    "title": "Theory of Forms (Ideas)",
+    "description": "Platonic metaphysical doctrine that the non-physical, eternal, and unchanging Forms (or Ideas) represent the most accurate reality, of which material objects are imperfect copies."
+  },
+  {
+    "slug": "tripartite-soul",
+    "title": "The Tripartite Soul",
+    "description": "Plato's psychological model dividing human soul into three faculties: Reason (Logos), Spirit/Passion (Thumos), and Appetite (Epithumia), with justice being their proper internal hierarchy."
+  },
+  {
+    "slug": "golden-mean",
+    "title": "The Golden Mean (Doctrine of the Mean)",
+    "description": "Aristotle's ethical principle that virtue is a balanced mean state between two vices: one of deficiency and one of excess (e.g., courage between cowardice and recklessness)."
+  },
+  {
+    "slug": "four-causes",
+    "title": "The Four Causes",
+    "description": "Aristotle's teleological explanation of why things exist and change: Material cause (matter), Formal cause (shape/essence), Efficient cause (agent), and Final cause (telos/purpose)."
+  },
+  {
+    "slug": "eudaimonia",
+    "title": "Eudaimonia (Human Flourishing)",
+    "description": "Central goal of ancient Greek virtue ethics: the state of complete human flourishing, fulfillment, and living well in accord with rational virtue over an entire life."
+  },
+  {
+    "slug": "ataraxia",
+    "title": "Ataraxia (Mental Equanimity)",
+    "description": "Hellenistic philosophical ideal of untroubled, lucid tranquility of mind, sought by Epicureans through removal of fear/pain and by Pyrrhonists through suspension of judgment."
+  },
+  {
+    "slug": "dichotomy-of-control",
+    "title": "The Dichotomy of Control",
+    "description": "Foundational Stoic principle of Epictetus: dividing all things into what is up to us (opinions, intentions, desires, aversions) and what is not (body, property, reputation, external events)."
+  },
+  {
+    "slug": "amor-fati",
+    "title": "Amor Fati (Love of Fate)",
+    "description": "Stoic and Nietzschean attitude of not merely enduring necessity and suffering, but actively loving and welcoming everything that has happened as essential to reality."
+  },
+  {
+    "slug": "epoche",
+    "title": "Epoché (Suspension of Judgment)",
+    "description": "Skeptical practice of withholding assent from all non-evident dogma, leading dialectically to freedom from anxiety and inner peace."
+  },
+  {
+    "slug": "ship-of-theseus",
+    "title": "The Ship of Theseus",
+    "description": "Ancient thought experiment on identity over time: if every wooden plank of a ship is replaced over years, is it fundamentally the same ship? What if the old planks are rebuilt?"
+  },
+  {
+    "slug": "ring-of-gyges",
+    "title": "The Ring of Gyges",
+    "description": "Plato's moral challenge in Republic: a shepherd finds a ring granting invisibility. Would any person remain just if they could commit crimes without fear of detection?"
+  },
+  {
+    "slug": "brain-in-a-vat",
+    "title": "Brain in a Vat",
+    "description": "Modern epistemological thought experiment (Gilbert Harman / Hilary Putnam) updating Descartes's evil demon: how can you know you are not a disembodied brain wired to a computer simulation?"
+  },
+  {
+    "slug": "chinese-room",
+    "title": "The Chinese Room Argument",
+    "description": "John Searle's thought experiment against strong AI: a person manipulating Chinese symbols using an English rulebook appears fluent without having any actual understanding or intentionality."
+  },
+  {
+    "slug": "trolley-problem",
+    "title": "The Trolley Problem",
+    "description": "Philippa Foot's moral dilemma: a runaway trolley is heading toward five people on a track. Is it morally permissible to pull a lever diverting it to kill one person instead?"
+  },
+  {
+    "slug": "veil-of-ignorance",
+    "title": "The Veil of Ignorance (Original Position)",
+    "description": "John Rawls's device for establishing fair social contracts: choosing societal rules without knowing one's future wealth, class, race, gender, intelligence, or health."
+  },
+  {
+    "slug": "experience-machine",
+    "title": "The Experience Machine",
+    "description": "Robert Nozick's refutation of psychological hedonism: would you plug permanently into a machine simulating a perfect life, or do humans desire real contact with truth and reality?"
+  },
+  {
+    "slug": "russells-teapot",
+    "title": "Russell's Teapot",
+    "description": "Bertrand Russell's analogy demonstrating that the burden of proof rests upon the person making unfalsifiable assertions, not upon skeptics to disprove them."
+  },
+  {
+    "slug": "buridans-ass",
+    "title": "Buridan's Ass",
+    "description": "Paradox of rational choice: a perfectly rational, starving and thirsty donkey placed midway between equally appetizing hay and water starves because reason provides no ground to choose one first."
+  },
+  {
+    "slug": "pascals-wager",
+    "title": "Pascal's Wager",
+    "description": "Pragmatic decision-theory argument for belief in God: given infinite potential gain versus finite loss, rational self-interest dictates wagering that God exists."
+  },
+  {
+    "slug": "flying-man",
+    "title": "The Flying Man (Floating Man)",
+    "description": "Avicenna's thought experiment on self-awareness: a man created instantaneously in mid-air with sensory deprivation would still possess undeniable self-conscious awareness of his soul's existence."
+  },
+  {
+    "slug": "marys-room",
+    "title": "Mary the Color Scientist (Knowledge Argument)",
+    "description": "Frank Jackson's argument against physicalism: Mary knows every physical fact about color vision from a black-and-white room. When she steps outside and sees red, does she learn something new (qualia)?"
+  },
+  {
+    "slug": "philosophical-zombie",
+    "title": "Philosophical Zombie (P-Zombie)",
+    "description": "David Chalmers's thought experiment on consciousness: an entity physically and behaviorally indistinguishable from a human, but lacking any internal subjective experience (qualia)."
+  },
+  {
+    "slug": "twin-earth",
+    "title": "Twin Earth",
+    "description": "Hilary Putnam's semantic externalist thought experiment: on Twin Earth, a liquid identical to water is XYZ. Meanings 'just ain't in the head'; reference is tied to external reality."
+  },
+  {
+    "slug": "swampman",
+    "title": "Swampman",
+    "description": "Donald Davidson's thought experiment: lightning strikes a swamp, creating an exact molecule-for-molecule replica of a man. Does the creature possess real thoughts and memories without historical connection?"
+  },
+  {
+    "slug": "achilles-and-the-tortoise",
+    "title": "Achilles and the Tortoise",
+    "description": "Zeno's paradox of motion: swift Achilles can never overtake a slow tortoise with a head start, because he must first reach where it was, by which time it has advanced further."
+  },
+  {
+    "slug": "the-arrow-paradox",
+    "title": "The Arrow Paradox",
+    "description": "Zeno's paradox of time: at every indivisible instant, an arrow in flight occupies an exact space equal to itself, meaning it is at rest; thus motion is an illusion."
+  },
+  {
+    "slug": "sorites-paradox",
+    "title": "The Sorites Paradox (Paradox of the Heap)",
+    "description": "Vagueness paradox: if one grain of sand does not make a heap, and adding one grain never turns non-heap into a heap, how do heaps ever exist?"
+  },
+  {
+    "slug": "liar-paradox",
+    "title": "The Liar Paradox",
+    "description": "Ancient self-referential semantic paradox: 'This statement is false.' If true, it is false; if false, it is true."
+  },
+  {
+    "slug": "newcombs-problem",
+    "title": "Newcomb's Paradox",
+    "description": "Decision theory paradox involving an infallible predictor offering two boxes: tests the clash between causal decision theory and evidential decision theory."
+  },
+  {
+    "slug": "prisoners-dilemma",
+    "title": "The Prisoner's Dilemma",
+    "description": "Game theory scenario where two purely rational individuals might not cooperate, even when it is in both of their best interests to do so."
+  },
+  {
+    "slug": "cogito-ergo-sum",
+    "title": "Cogito, Ergo Sum (The Cogito)",
+    "description": "René Descartes's indubitable foundation of knowledge: the very act of doubting one's existence proves the existence of the thinking subject."
+  },
+  {
+    "slug": "tabula-rasa",
+    "title": "Tabula Rasa (The Blank Slate)",
+    "description": "John Locke's empiricist model: the human mind at birth is an empty writing tablet, with all ideas and knowledge acquired subsequently through sensory experience."
+  },
+  {
+    "slug": "categorical-imperative",
+    "title": "The Categorical Imperative",
+    "description": "Immanuel Kant's supreme deontological law: 'Act only according to that maxim whereby you can at the same time will that it should become a universal law.'"
+  },
+  {
+    "slug": "synthetic-a-priori",
+    "title": "Synthetic A Priori Judgments",
+    "description": "Kant's epistemological breakthrough: propositions that are informative (synthetic) yet known independently of particular experience (a priori), such as mathematics and causal principles."
+  },
+  {
+    "slug": "panopticon",
+    "title": "The Panopticon",
+    "description": "Jeremy Bentham's institutional prison architecture, adapted by Michel Foucault into a master metaphor for modern disciplinary surveillance and internalized power."
+  },
+  {
+    "slug": "master-slave-dialectic",
+    "title": "The Master-Slave Dialectic (Lordship and Bondage)",
+    "description": "Hegel's phenomenological narrative in which two conscious beings battle for recognition, showing how the servant ultimately achieves self-consciousness through creative labor."
+  },
+  {
+    "slug": "will-to-power",
+    "title": "The Will to Power (Der Wille zur Macht)",
+    "description": "Nietzsche's psychological and metaphysical concept describing the fundamental drive of all living beings to grow, overcome resistance, and assert vitality."
+  },
+  {
+    "slug": "eternal-recurrence",
+    "title": "The Eternal Recurrence",
+    "description": "Nietzsche's ultimate existential test: could you bear the thought of reliving your exact life, in every detail, infinite times? The supreme affirmative test of Amor Fati."
+  },
+  {
+    "slug": "ubermensch",
+    "title": "The Übermensch (The Overman)",
+    "description": "Nietzsche's ideal of the self-mastering individual who overcomes nihilism, creates new values, and affirms life in the aftermath of the Death of God."
+  },
+  {
+    "slug": "leap-of-faith",
+    "title": "The Leap of Faith",
+    "description": "Kierkegaard's concept that religious truth and belief in God cannot be arrived at by objective logical deduction, requiring an existential, passionate subjective leap across doubt."
+  },
+  {
+    "slug": "teleological-suspension-of-the-ethical",
+    "title": "Teleological Suspension of the Ethical",
+    "description": "Kierkegaard's analysis of Abraham sacrificing Isaac: a higher divine duty temporarily suspends universal moral duty, creating spiritual dread (Angst)."
+  },
+  {
+    "slug": "historical-materialism",
+    "title": "Historical Materialism",
+    "description": "Karl Marx's methodological approach asserting that human history and societal superstructures (laws, politics, religion) are determined by the material economic base and class struggle."
+  },
+  {
+    "slug": "commodity-fetishism",
+    "title": "Commodity Fetishism",
+    "description": "Marx's critique of capitalism: social relations between working human beings are disguised as objective, mystical economic relationships between traded commodities."
+  },
+  {
+    "slug": "pragmatic-maxim",
+    "title": "The Pragmatic Maxim",
+    "description": "C.S. Peirce's principle of meaning: consider what effects that might have practical bearings we conceive the object of our conception to have; our conception of these effects is the whole of our conception of the object."
+  },
+  {
+    "slug": "sense-and-reference",
+    "title": "Sense and Reference (Sinn und Bedeutung)",
+    "description": "Gottlob Frege's distinction between the objective mode of presentation (Sense) of a term and the actual object it picks out (Reference), e.g., Morning Star and Evening Star."
+  },
+  {
+    "slug": "language-games",
+    "title": "Language-Games (Sprachspiele)",
+    "description": "Ludwig Wittgenstein's late philosophy: language is not an abstract mirror of reality, but an open collection of practical human activities with rules interwoven into 'forms of life.'"
+  },
+  {
+    "slug": "private-language-argument",
+    "title": "The Private Language Argument",
+    "description": "Wittgenstein's proof that a language that could only ever be understood by one solitary person (referring to private sensations) is conceptually impossible, because rules require social criteria."
+  },
+  {
+    "slug": "falsificationism",
+    "title": "Falsificationism",
+    "description": "Karl Popper's demarcation criterion: for a theory to be genuinely scientific, it must make testable predictions capable of being proven false by empirical observation."
+  },
+  {
+    "slug": "paradigm-shift",
+    "title": "Paradigm Shift",
+    "description": "Thomas Kuhn's concept of scientific revolutions: normal science within an accepted consensus is periodically disrupted by anomalies, culminating in a radical shift to a new incommensurable paradigm."
+  },
+  {
+    "slug": "dasein",
+    "title": "Dasein (Being-in-the-World)",
+    "description": "Martin Heidegger's term for human existence: beings for whom their very Being is an issue, defined fundamentally by care, thrownness, and engagement with a shared world."
+  },
+  {
+    "slug": "being-towards-death",
+    "title": "Being-Towards-Death (Sein-zum-Tode)",
+    "description": "Heidegger's existential concept: an authentic human life requires resolute awareness of one's inescapable mortality, which rescues existence from superficial everyday conformity."
+  },
+  {
+    "slug": "existence-precedes-essence",
+    "title": "Existence Precedes Essence",
+    "description": "Jean-Paul Sartre's fundamental thesis of existentialism: humans first exist, encounter themselves in the world, and only then define who and what they are through choices."
+  },
+  {
+    "slug": "bad-faith",
+    "title": "Bad Faith (Mauvaise Foi)",
+    "description": "Sartre's analysis of self-deception: pretending one has no choice or is determined by external circumstances, fleeing the anguish of radical freedom."
+  },
+  {
+    "slug": "the-absurd",
+    "title": "The Absurd",
+    "description": "Albert Camus's concept of the irreconcilable collision between humanity's desperate desire for inherent meaning and the cold, silent indifference of the universe."
+  },
+  {
+    "slug": "banality-of-evil",
+    "title": "The Banality of Evil",
+    "description": "Hannah Arendt's insight reporting on the trial of Adolf Eichmann: immense systemic evil is often committed not by demonic sadists, but by thoughtless, bureaucratic functionaries blindly following orders."
+  },
+  {
+    "slug": "differance",
+    "title": "Différance",
+    "description": "Jacques Derrida's deconstructive neologism combining 'to defer' and 'to differ': meaning in language is never immediately present, but endlessly postponed along chains of signifiers."
+  },
+  {
+    "slug": "biopolitics",
+    "title": "Biopolitics & Biopower",
+    "description": "Michel Foucault's analysis of modern governance: power shifting from the sovereign right to kill to regulatory techniques managing life, bodies, birthrates, and populations."
+  },
+  {
+    "slug": "original-position",
+    "title": "The Original Position",
+    "description": "John Rawls's hypothetical state of primordial fairness behind the Veil of Ignorance to deduce impartial principles of justice."
+  },
+  {
+    "slug": "harm-principle",
+    "title": "The Harm Principle",
+    "description": "John Stuart Mill's liberal ethical boundary: the only purpose for which power can be rightfully exercised over any member of a civilized community, against his will, is to prevent harm to others."
+  },
+  {
+    "slug": "sunyata",
+    "title": "Śūnyatā (Emptiness)",
+    "description": "Central Mahayana Buddhist insight perfected by Nagarjuna: all things lack independent, permanent self-existence (svabhava), existing purely in interrelation."
+  },
+  {
+    "slug": "pratityasamutpada",
+    "title": "Pratītyasamutpāda (Dependent Origination)",
+    "description": "Buddhist doctrine of universal causality: all physical and mental phenomena arise in dependence upon conditions, with nothing existing autonomously."
+  },
+  {
+    "slug": "anatta",
+    "title": "Anattā (Non-Self / Not-Self)",
+    "description": "Core Buddhist teaching that there is no unchanging, permanent soul or essence in living beings; the self is an impermanent bundle of aggregates (skandhas)."
+  },
+  {
+    "slug": "maya",
+    "title": "Māyā (Illusion / Appearance)",
+    "description": "Advaita Vedanta concept that the empirical world of duality, separation, and multiplicity is a cosmic illusion veiling the single underlying reality of Brahman."
+  },
+  {
+    "slug": "wu-wei",
+    "title": "Wu Wei (Effortless Action)",
+    "description": "Daoist virtue of acting in perfect, spontaneous alignment with the natural flow of the universe (Dao), achieving maximum effect without artificial striving or friction."
+  },
+  {
+    "slug": "yin-yang",
+    "title": "Yin and Yang",
+    "description": "Ancient Chinese cosmological principle of complementary, mutually generating opposites (dark/light, soft/hard, feminine/masculine) whose dynamic balance sustains reality."
+  },
+  {
+    "slug": "ren-and-li",
+    "title": "Ren and Li (Benevolence and Ritual)",
+    "description": "Twin pillars of Confucian ethics: Ren represents genuine inward compassion and humaneness; Li provides the external social rites and behavioral dignity that express it."
+  },
+  {
+    "slug": "ahimsa",
+    "title": "Ahiṃsā (Non-Injury / Non-Violence)",
+    "description": "Foundational ethical vow across Jainism, Buddhism, and Hinduism: absolute reverence for all sentient life, rejecting violence in thought, speech, and action."
+  },
+  {
+    "slug": "anekantavada",
+    "title": "Anekāntavāda (Many-Sidedness of Truth)",
+    "description": "Jain epistemological doctrine that reality is infinitely complex, meaning no single human perspective can grasp the absolute truth in full (illustrated by the Blind Men and the Elephant)."
+  }
+]

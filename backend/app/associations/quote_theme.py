@@ -1,6 +1,6 @@
 from sqlalchemy import Column, ForeignKey, Table
 
-from app.models.base import Base
+from app.db.base import Base
 
 
 quote_theme = Table(

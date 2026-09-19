@@ -6,7 +6,7 @@ from app.schemas.pagination import PaginatedResponse, PaginationParams
 from app.services.story_service import StoryService
 from app.utils.pagination import build_paginated_response
 
-router = APIRouter(prefix="/storys", tags=["Storys"])
+router = APIRouter(prefix="/stories", tags=["Stories"])
 
 
 @router.get("/", response_model=PaginatedResponse[StoryResponse])

@@ -1,0 +1,242 @@
+[
+  {
+    "slug": "thales-solar-eclipse",
+    "title": "Thales Predicts Solar Eclipse",
+    "event_date": "0585-05-28",
+    "description": "Thales of Miletus accurately predicts a solar eclipse, marking the birth of Western natural philosophy and rational science free of mythological explanations."
+  },
+  {
+    "slug": "buddha-enlightenment",
+    "title": "Siddhartha Gautama Attains Enlightenment",
+    "event_date": "0528-01-01",
+    "description": "Under the Bodhi Tree in Bodh Gaya, Siddhartha Gautama attains supreme awakening, formulating the Four Noble Truths and launching Buddhist philosophy."
+  },
+  {
+    "slug": "socrates-trial-execution",
+    "title": "The Trial and Execution of Socrates",
+    "event_date": "0399-05-01",
+    "description": "Athens sentences 70-year-old Socrates to death by hemlock for impiety and corrupting youth; his martyrdom sparks Plato's dialogues and enshrines critical inquiry."
+  },
+  {
+    "slug": "founding-platonic-academy",
+    "title": "Plato Founds the Academy in Athens",
+    "event_date": "0387-01-01",
+    "description": "Plato establishes the Academy outside the walls of Athens, the earliest known higher educational institution in the Western world, which endures for nine centuries."
+  },
+  {
+    "slug": "founding-aristotelian-lyceum",
+    "title": "Aristotle Founds the Lyceum",
+    "event_date": "0335-01-01",
+    "description": "Aristotle returns to Athens and opens the Peripatetic school at the Lyceum, building the ancient world's first great research library and zoological collection."
+  },
+  {
+    "slug": "epicurus-founds-garden",
+    "title": "Epicurus Establishes 'The Garden'",
+    "event_date": "0306-01-01",
+    "description": "Epicurus purchases a house with a walled garden in Athens, welcoming women, slaves, and foreigners to practice philosophy and seek freedom from anxiety."
+  },
+  {
+    "slug": "zeno-founds-stoicism",
+    "title": "Zeno of Citium Founds Stoicism",
+    "event_date": "0300-01-01",
+    "description": "Zeno gathers disciples at the Stoa Poikile (Painted Porch) in the Athenian Agora, teaching that virtue is the sole good and launching Stoicism."
+  },
+  {
+    "slug": "death-of-cicero",
+    "title": "Assassination of Cicero",
+    "event_date": "0043-12-07",
+    "description": "Mark Antony's soldiers assassinate Cicero at Formiae; his severed hands and head are nailed to the Rostra in the Roman Forum, marking the death of the Roman Republic."
+  },
+  {
+    "slug": "seneca-forced-suicide",
+    "title": "Forced Suicide of Seneca",
+    "event_date": "0065-04-12",
+    "description": "Emperor Nero accuses Seneca of complicity in the Pisonian conspiracy, ordering him to commit suicide; Seneca meets death with Stoic equanimity."
+  },
+  {
+    "slug": "death-of-marcus-aurelius",
+    "title": "Death of Emperor Marcus Aurelius",
+    "event_date": "0180-03-17",
+    "description": "Marcus Aurelius dies at Sirmium or Vindobona on the northern frontier; his private notebooks are preserved as the 'Meditations', ending the Pax Romana."
+  },
+  {
+    "slug": "murder-of-hypatia",
+    "title": "Murder of Hypatia in Alexandria",
+    "event_date": "0415-03-01",
+    "description": "A Christian mob led by Peter the Lector drags the Neoplatonist philosopher Hypatia from her chariot and murders her, symbolizing the decline of Hellenistic scholarship."
+  },
+  {
+    "slug": "closure-platonic-academy",
+    "title": "Justinian Closes the Academy in Athens",
+    "event_date": "0529-01-01",
+    "description": "Byzantine Emperor Justinian forbids pagans from teaching philosophy; Neoplatonist scholars flee to the Sasanian Persian court of King Khosrow I."
+  },
+  {
+    "slug": "house-of-wisdom-baghdad",
+    "title": "Founding of the House of Wisdom in Baghdad",
+    "event_date": "0830-01-01",
+    "description": "Abbasid Caliph Al-Ma'mun expands the Bayt al-Hikma, initiating the monumental Graeco-Arabic translation movement that preserves Aristotle and Plato."
+  },
+  {
+    "slug": "condemnations-of-1277",
+    "title": "The Condemnations of 1277 in Paris",
+    "event_date": "1277-03-07",
+    "description": "Bishop Étienne Tempier of Paris condemns 219 philosophical propositions, including radical Aristotelianism and Averroism, stimulating new medieval physics."
+  },
+  {
+    "slug": "fall-of-constantinople",
+    "title": "Fall of Constantinople",
+    "event_date": "1453-05-29",
+    "description": "Ottoman conquest of Constantinople prompts Byzantine scholars to flee to Italy carrying classical Greek philosophical manuscripts, igniting the Renaissance."
+  },
+  {
+    "slug": "burning-of-giordano-bruno",
+    "title": "Burning of Giordano Bruno at the Stake",
+    "event_date": "1600-02-17",
+    "description": "The Roman Inquisition burns Giordano Bruno at Campo de' Fiori in Rome for cosmological and theological heresies, making him a martyr of free thought."
+  },
+  {
+    "slug": "descartes-stove-dreams",
+    "title": "Descartes's Stove-Headed Room Dreams",
+    "event_date": "1619-11-10",
+    "description": "Shut in a heated room (poêle) in Neuburg an der Donau, Descartes experiences three visionary dreams revealing the foundations of a universal rational science."
+  },
+  {
+    "slug": "galileo-abjuration",
+    "title": "Galileo Galilei's Inquisitorial Trial",
+    "event_date": "1633-06-22",
+    "description": "Galileo is forced to abjure heliocentrism by the Holy Office in Rome and sentenced to house arrest, crystallizing the struggle between empirical science and dogma."
+  },
+  {
+    "slug": "spinoza-excommunication",
+    "title": "Spinoza Excommunicated in Amsterdam",
+    "event_date": "1656-07-27",
+    "description": "The Portuguese Jewish community of Amsterdam issues a fierce writ of cherem (excommunication) against 23-year-old Spinoza for his 'monstrous heresies'."
+  },
+  {
+    "slug": "lisbon-earthquake",
+    "title": "The Great Lisbon Earthquake",
+    "event_date": "1755-11-01",
+    "description": "A catastrophic earthquake and tsunami devastates Lisbon on All Saints' Day, shattering European belief in naive theological optimism and inspiring Voltaire's Candide."
+  },
+  {
+    "slug": "kant-critique-pure-reason",
+    "title": "Publication of Critique of Pure Reason",
+    "event_date": "1781-05-01",
+    "description": "Immanuel Kant publishes his Critique of Pure Reason after a decade of silence, overturning dogmatic metaphysics with Transcendental Idealism."
+  },
+  {
+    "slug": "storming-of-the-bastille",
+    "title": "French Revolution and Rights of Man",
+    "event_date": "1789-07-14",
+    "description": "The French Revolution erupts, putting Enlightenment political philosophy (Rousseau, Voltaire, Montesquieu) and human rights into world-historical practice."
+  },
+  {
+    "slug": "hegel-phenomenology-jena",
+    "title": "Hegel Finishes Phenomenology Amid Battle of Jena",
+    "event_date": "1806-10-13",
+    "description": "As Napoleon crushes the Prussian army at the Battle of Jena, Hegel completes the final pages of the Phenomenology of Spirit, sighting Napoleon as 'the World-Soul on horseback'."
+  },
+  {
+    "slug": "communist-manifesto-1848",
+    "title": "Publication of The Communist Manifesto",
+    "event_date": "1848-02-21",
+    "description": "Karl Marx and Friedrich Engels publish their manifesto in London on the eve of the European revolutions of 1848, launching revolutionary Marxism."
+  },
+  {
+    "slug": "darwin-origin-of-species",
+    "title": "Darwin Publishes On the Origin of Species",
+    "event_date": "1859-11-24",
+    "description": "Charles Darwin's theory of evolution by natural selection transforms Western ontology, philosophical anthropology, and teleological thinking."
+  },
+  {
+    "slug": "nietzsche-turin-collapse",
+    "title": "Nietzsche's Mental Collapse in Turin",
+    "event_date": "1889-01-03",
+    "description": "Nietzsche collapses in Turin weeping over a beaten carriage horse, entering irreversible dementia and ending one of the most explosive philosophical careers in history."
+  },
+  {
+    "slug": "principia-mathematica",
+    "title": "Russell and Whitehead Publish Principia Mathematica",
+    "event_date": "1910-01-01",
+    "description": "Bertrand Russell and Alfred North Whitehead publish their monumental three-volume treatise attempting to ground all mathematics in formal symbolic logic."
+  },
+  {
+    "slug": "vienna-circle-manifesto",
+    "title": "The Vienna Circle Publishes Its Manifesto",
+    "event_date": "1929-08-01",
+    "description": "Moritz Schlick, Rudolf Carnap, and Otto Neurath publish 'The Scientific Conception of the World', establishing Logical Positivism across the globe."
+  },
+  {
+    "slug": "existentialism-is-a-humanism",
+    "title": "Sartre Delivers 'Existentialism Is a Humanism'",
+    "event_date": "1945-10-29",
+    "description": "Jean-Paul Sartre delivers a packed public lecture in liberated Paris, launching post-war Existentialism into an international cultural and philosophical phenomenon."
+  },
+  {
+    "slug": "pre-socratic-heraclitus-book",
+    "title": "Heraclitus Deposits His Book in Ephesus",
+    "event_date": "0499-01-01",
+    "description": "Heraclitus deposits his cryptic book on nature in the great Temple of Artemis at Ephesus, deliberately writing in aphorisms to conceal wisdom from the superficial."
+  },
+  {
+    "slug": "battle-of-salamis",
+    "title": "Battle of Salamis & Athenian Classical Age",
+    "event_date": "0480-09-28",
+    "description": "The Greek naval victory at Salamis preserves Greek autonomy against the Persian Empire, initiating the golden intellectual age of Classical Athens."
+  },
+  {
+    "slug": "death-of-alexander",
+    "title": "Death of Alexander and Dawn of Hellenistic Era",
+    "event_date": "0323-06-11",
+    "description": "Alexander the Great dies in Babylon at 32; his empire fractures, dispersing Greek thought across the Mediterranean and giving birth to the Hellenistic cosmopolitan philosophies (Stoicism, Epicureanism, Skepticism)."
+  },
+  {
+    "slug": "qin-burning-of-books",
+    "title": "Qin Dynasty Burning of Books and Burying of Scholars",
+    "event_date": "0213-01-01",
+    "description": "Emperor Qin Shi Huang, advised by Legalist minister Li Si, orders the burning of classic Confucian philosophical texts and buries 460 scholars to enforce ideological conformity."
+  },
+  {
+    "slug": "edict-of-milan",
+    "title": "The Edict of Milan",
+    "event_date": "0313-02-01",
+    "description": "Emperors Constantine and Licinius grant religious tolerance across the Roman Empire, initiating the historical transition of classical pagan philosophy into early Christian thought."
+  },
+  {
+    "slug": "sack-of-rome-augustine",
+    "title": "Visigoth Sack of Rome and City of God",
+    "event_date": "0410-08-24",
+    "description": "Alaric sacks Rome, prompting pagans to blame Christianity; Augustine responds with his magnum opus 'The City of God', formulating a new theology of history."
+  },
+  {
+    "slug": "first-crusade",
+    "title": "The First Crusade and Cultural Contact",
+    "event_date": "1095-11-27",
+    "description": "Pope Urban II calls the Council of Clermont; European contact with Islamic civilizations initiates the rediscovery and translation of lost classical Greek texts into Latin."
+  },
+  {
+    "slug": "summa-completed",
+    "title": "Thomas Aquinas Completes Summa Theologiae",
+    "event_date": "1273-12-06",
+    "description": "Thomas Aquinas experiences a mystical vision during Mass in Naples and abruptly ceases writing: 'All that I have written seems like straw compared to what has been revealed to me.'"
+  },
+  {
+    "slug": "kant-prolegomena",
+    "title": "Kant Publishes Prolegomena",
+    "event_date": "1783-01-01",
+    "description": "Kant publishes his Prolegomena to Any Future Metaphysics, stating famously that reading David Hume was the spark that 'first interrupted my dogmatic slumber.'"
+  },
+  {
+    "slug": "mill-on-liberty-published",
+    "title": "John Stuart Mill Publishes On Liberty",
+    "event_date": "1859-02-01",
+    "description": "John Stuart Mill publishes 'On Liberty', establishing the foundational defense of individual autonomy, minority rights, and freedom of expression against the tyranny of the majority."
+  },
+  {
+    "slug": "rawls-theory-of-justice",
+    "title": "Publication of A Theory of Justice",
+    "event_date": "1971-01-01",
+    "description": "John Rawls publishes 'A Theory of Justice', revitalizing normative political philosophy and establishing the standard contemporary framework for distributive justice."
+  }
+]
