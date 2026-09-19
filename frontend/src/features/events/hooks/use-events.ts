@@ -15,6 +15,14 @@ export function useEvents(page: number) {
   });
 }
 
+export function useTimelineEvents() {
+  return useQuery({
+    queryKey: eventsQueryKeys.list(1, 100),
+    queryFn: () => getEvents({ page: 1, size: 100 }),
+    placeholderData: keepPreviousData,
+  });
+}
+
 export function useEvent(slug: string) {
   return useQuery({
     queryKey: eventsQueryKeys.detail(slug),

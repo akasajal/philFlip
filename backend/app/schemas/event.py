@@ -25,5 +25,8 @@ class EventResponse(EventBase):
     id: int
     created_at: datetime
     updated_at: datetime
+    era: str = "CE"
+    year_num: int = 0
+    year_display: str = ""
 
     model_config = ConfigDict(from_attributes=True)

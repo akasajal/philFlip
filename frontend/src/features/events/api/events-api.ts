@@ -8,6 +8,9 @@ export const eventSchema = z.object({
   title: z.string(),
   event_date: z.string().nullable(),
   description: z.string().nullable(),
+  era: z.string().optional(),
+  year_num: z.number().optional(),
+  year_display: z.string().optional(),
   created_at: z.string(),
   updated_at: z.string(),
 });
@@ -26,10 +29,14 @@ export const eventsResponseSchema = z.object({
 
 // Named HistoricalEvent to avoid collision with the global DOM Event type
 export type HistoricalEvent = z.infer<typeof eventSchema>;
-export type EventListParams = { page: number; size: number };
+export type EventListParams = { page?: number; size?: number };
 
-export async function getEvents(params: EventListParams) {
-  const response = await apiClient.get("/events/", { params });
+export async function getEvents(params: EventListParams = { page: 1, size: 100 }) {
+  const queryParams = {
+    page: params.page ?? 1,
+    size: params.size ?? 100,
+  };
+  const response = await apiClient.get("/events/", { params: queryParams });
   return eventsResponseSchema.parse(response.data);
 }
 

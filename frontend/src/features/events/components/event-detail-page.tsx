@@ -7,16 +7,24 @@ import { useEvent } from "@/features/events/hooks/use-events";
 
 type EventDetailPageProps = { slug: string };
 
-function formatEventDate(dateStr: string | null): string | null {
-  if (!dateStr) return null;
+function formatEventDate(
+  dateStr: string | null,
+  era?: string,
+  yearDisplay?: string,
+): string | null {
+  if (yearDisplay && (era === "BCE" || yearDisplay.includes("BCE"))) {
+    return yearDisplay.includes("BCE") ? yearDisplay : `${yearDisplay} BCE`;
+  }
+  if (!dateStr) return yearDisplay || null;
   try {
-    return new Date(dateStr).toLocaleDateString("en-GB", {
+    const formatted = new Date(dateStr).toLocaleDateString("en-GB", {
       year: "numeric",
       month: "long",
       day: "numeric",
     });
+    return era === "CE" ? `${formatted} CE` : formatted;
   } catch {
-    return dateStr;
+    return yearDisplay || dateStr;
   }
 }
 
@@ -31,11 +39,11 @@ export function EventDetailPage({ slug }: EventDetailPageProps) {
           title={event.title}
           description={event.description}
           meta={
-            event.event_date != null ? (
+            event.event_date != null || event.year_display ? (
               <div className="space-y-2">
                 <ReadingSectionTitle>Date</ReadingSectionTitle>
                 <p className="text-xl font-medium text-foreground">
-                  {formatEventDate(event.event_date)}
+                  {formatEventDate(event.event_date, event.era, event.year_display)}
                 </p>
               </div>
             ) : null
