@@ -25,13 +25,16 @@ export const booksResponseSchema = z.object({
 });
 
 export type Book = z.infer<typeof bookSchema>;
-export type BookListParams = { page?: number; size?: number };
+export type BookListParams = { page?: number; size?: number; author?: string };
 
 export async function getBooks(params: BookListParams = { page: 1, size: 24 }) {
-  const queryParams = {
+  const queryParams: Record<string, string | number> = {
     page: params.page ?? 1,
     size: params.size ?? 24,
   };
+  if (params.author) {
+    queryParams.author = params.author;
+  }
   const response = await apiClient.get("/books/", { params: queryParams });
   return booksResponseSchema.parse(response.data);
 }

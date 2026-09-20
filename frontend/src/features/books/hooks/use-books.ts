@@ -21,3 +21,12 @@ export function useBook(slug: string) {
     queryFn: () => getBook(slug),
   });
 }
+
+export function useAuthorBooks(authorSlug: string) {
+  return useQuery({
+    queryKey: ["books", "by-author", authorSlug],
+    queryFn: () => getBooks({ author: authorSlug, size: 50 }),
+    enabled: Boolean(authorSlug),
+  });
+}
+

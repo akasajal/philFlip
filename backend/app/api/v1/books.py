@@ -11,10 +11,15 @@ router = APIRouter(prefix="/books", tags=["Books"])
 
 @router.get("/", response_model=PaginatedResponse[BookResponse])
 def get_books(
+    author: str | None = None,
     pagination: PaginationParams = Depends(get_pagination_params),
     service: BookService = Depends(get_book_service),
 ):
-    page = service.get_paginated(page=pagination.page, size=pagination.size)
+    page = service.get_paginated(
+        page=pagination.page,
+        size=pagination.size,
+        author=author,
+    )
     return build_paginated_response(page, pagination)
 
 
