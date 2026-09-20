@@ -30,13 +30,13 @@ export const NAV_ITEMS = [
     status: "active",
   },
   {
-    label: "Themes",
-    href: "/themes",
+    label: "Traditions",
+    href: "/schools",
     status: "active",
   },
   {
-    label: "Search",
-    href: "/search",
+    label: "Themes",
+    href: "/themes",
     status: "active",
   },
 ] as const;

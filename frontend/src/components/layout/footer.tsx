@@ -11,6 +11,7 @@ const FOOTER_LINKS = [
   { label: "Books", href: "/books" },
   { label: "Stories", href: "/stories" },
   { label: "Events", href: "/events" },
+  { label: "Traditions", href: "/schools" },
   { label: "Search", href: "/search" },
 ];
 
