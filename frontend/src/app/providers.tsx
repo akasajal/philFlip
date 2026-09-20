@@ -6,6 +6,20 @@ import { useState } from "react";
 
 import { AuthProvider } from "@/features/auth/hooks/use-auth";
 
+// Suppress React 19's false-positive warning about next-themes anti-flash script tags
+if (typeof window !== "undefined" && process.env.NODE_ENV === "development") {
+  const originalConsoleError = console.error;
+  console.error = (...args: unknown[]) => {
+    if (
+      typeof args[0] === "string" &&
+      args[0].includes("Encountered a script tag while rendering React component")
+    ) {
+      return;
+    }
+    originalConsoleError.apply(console, args);
+  };
+}
+
 type ProvidersProps = {
   children: React.ReactNode;
 };
