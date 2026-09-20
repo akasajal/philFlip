@@ -5,6 +5,8 @@ import { EntityDetailShell } from "@/components/ui/entity-detail-shell";
 import { ReadingSectionTitle } from "@/components/ui/typography";
 import { useBook } from "@/features/books/hooks/use-books";
 
+import { formatHistoricalYear } from "@/lib/format-year";
+
 type BookDetailPageProps = { slug: string };
 
 export function BookDetailPage({ slug }: BookDetailPageProps) {
@@ -22,7 +24,7 @@ export function BookDetailPage({ slug }: BookDetailPageProps) {
               <div className="space-y-2">
                 <ReadingSectionTitle>Published</ReadingSectionTitle>
                 <p className="text-xl font-medium text-foreground">
-                  {book.published_year}
+                  {formatHistoricalYear(book.published_year)}
                 </p>
               </div>
             ) : null
