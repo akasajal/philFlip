@@ -22,6 +22,7 @@ from app.services.book_service import BookService
 from app.services.event_service import EventService
 from app.services.idea_service import IdeaService
 from app.services.quote_service import QuoteService
+from app.services.school_service import SchoolService
 from app.services.search_service import SearchService
 from app.services.story_service import StoryService
 from app.services.theme_service import ThemeService
@@ -57,6 +58,12 @@ def get_theme_service(
     db: Session = Depends(get_db),
 ) -> ThemeService:
     return ThemeService(db)
+
+
+def get_school_service(
+    db: Session = Depends(get_db),
+) -> SchoolService:
+    return SchoolService(db)
 
 
 def get_search_service(

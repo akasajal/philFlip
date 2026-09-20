@@ -3,11 +3,12 @@
 import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowLeft, BookOpen, Calendar, Compass, MapPin, Sparkles } from "lucide-react";
+import { ArrowLeft, BookOpen, Calendar, MapPin } from "lucide-react";
 
 import { ReadingBody, ReadingSectionTitle } from "@/components/ui/typography";
 import { getAuthorEraInfo } from "@/features/authors/components/author-card";
 import { AuthorTimeline } from "@/features/authors/components/author-timeline";
+import { AuthorLineageSection } from "@/features/authors/components/author-lineage-section";
 import { useAuthorBooks } from "@/features/books/hooks/use-books";
 import { SaveEntityButton } from "@/features/collections/components/save-entity-button";
 import type { Author } from "@/features/authors/types/author";
@@ -209,31 +210,11 @@ export function AuthorDetail({ author }: AuthorDetailProps) {
       </section>
 
       {/* Tradition & Intellectual Heritage */}
-      <section className="space-y-3 border-t border-border/80 pt-8">
-        <ReadingSectionTitle className="flex items-center gap-2 text-lg font-serif">
-          <Compass className="size-5 text-primary" />
-          <span>Tradition & Lineage</span>
-        </ReadingSectionTitle>
-        <div className="rounded-xl border border-border/60 bg-surface/40 p-5 space-y-2 text-sm">
-          <p className="font-medium text-foreground">
-            Historical Epoch: <span className="text-primary">{eraInfo.label}</span>
-          </p>
-          <p className="text-xs leading-relaxed text-muted-foreground">
-            {author.name} is a seminal figure whose inquiries helped formulate the
-            foundational debates of world philosophy. Their arguments continue to be
-            analyzed across ethics, epistemology, metaphysics, and political thought.
-          </p>
-          <div className="pt-2 flex items-center gap-2 text-xs">
-            <Sparkles className="size-3.5 text-primary" />
-            <Link
-              href={`/quotes?author=${author.slug}`}
-              className="font-semibold text-primary hover:underline"
-            >
-              Browse all quotes by {author.name} in the master quote catalog &rarr;
-            </Link>
-          </div>
-        </div>
-      </section>
+      <AuthorLineageSection
+        authorSlug={author.slug}
+        authorName={author.name}
+        eraLabel={eraInfo.label}
+      />
     </article>
   );
 }
