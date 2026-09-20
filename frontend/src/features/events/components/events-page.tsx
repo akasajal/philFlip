@@ -73,7 +73,7 @@ export function EventsPage() {
         {query.isPending ? (
           <TimelineSkeleton />
         ) : query.isError ? (
-          <ErrorState message="Could not load historical events timeline." onRetry={() => query.refetch()} />
+          <ErrorState title="Could not load historical events timeline." onRetry={() => query.refetch()} />
         ) : (
           <EventTimeline events={query.data.items} />
         )}

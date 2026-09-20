@@ -24,10 +24,14 @@ export const ideasResponseSchema = z.object({
 });
 
 export type Idea = z.infer<typeof ideaSchema>;
-export type IdeaListParams = { page: number; size: number };
+export type IdeaListParams = { page?: number; size?: number };
 
-export async function getIdeas(params: IdeaListParams) {
-  const response = await apiClient.get("/ideas/", { params });
+export async function getIdeas(params: IdeaListParams = { page: 1, size: 24 }) {
+  const queryParams = {
+    page: params.page ?? 1,
+    size: params.size ?? 24,
+  };
+  const response = await apiClient.get("/ideas/", { params: queryParams });
   return ideasResponseSchema.parse(response.data);
 }
 

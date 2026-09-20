@@ -5,12 +5,12 @@ import { keepPreviousData, useQuery } from "@tanstack/react-query";
 import { getIdea, getIdeas } from "@/features/ideas/api/ideas-api";
 import { ideasQueryKeys } from "@/features/ideas/api/query-keys";
 
-const PAGE_SIZE = 12;
+const DEFAULT_SIZE = 100;
 
-export function useIdeas(page: number) {
+export function useIdeas(page: number = 1, size: number = DEFAULT_SIZE) {
   return useQuery({
-    queryKey: ideasQueryKeys.list(page, PAGE_SIZE),
-    queryFn: () => getIdeas({ page, size: PAGE_SIZE }),
+    queryKey: ideasQueryKeys.list(page, size),
+    queryFn: () => getIdeas({ page, size }),
     placeholderData: keepPreviousData,
   });
 }

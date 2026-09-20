@@ -25,10 +25,14 @@ export const storiesResponseSchema = z.object({
 });
 
 export type Story = z.infer<typeof storySchema>;
-export type StoryListParams = { page: number; size: number };
+export type StoryListParams = { page?: number; size?: number };
 
-export async function getStories(params: StoryListParams) {
-  const response = await apiClient.get("/stories/", { params });
+export async function getStories(params: StoryListParams = { page: 1, size: 50 }) {
+  const queryParams = {
+    page: params.page ?? 1,
+    size: params.size ?? 50,
+  };
+  const response = await apiClient.get("/stories/", { params: queryParams });
   return storiesResponseSchema.parse(response.data);
 }
 

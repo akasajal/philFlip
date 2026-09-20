@@ -5,7 +5,7 @@ import { useMemo, useState } from "react";
 import { useThemes } from "@/features/themes/hooks/use-themes";
 import type { Theme } from "@/features/themes/types/theme";
 
-const PAGE_SIZE = 12;
+const PAGE_SIZE = 24;
 const DEFAULT_PAGE = 1;
 
 export function useThemeExplorer() {
