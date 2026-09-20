@@ -46,8 +46,10 @@ export function SearchPage({ initialQuery }: SearchPageProps) {
     }
 
     const names = [
-      ...suggestionsQuery.data.authors.map((author) => author.name),
-      ...suggestionsQuery.data.themes.map((theme) => theme.name),
+      ...(suggestionsQuery.data.authors ?? []).map((author) => author.name),
+      ...(suggestionsQuery.data.books ?? []).map((book) => book.title),
+      ...(suggestionsQuery.data.ideas ?? []).map((idea) => idea.title),
+      ...(suggestionsQuery.data.themes ?? []).map((theme) => theme.name),
     ];
 
     return Array.from(new Set(names)).slice(0, SUGGESTION_LIMIT);
@@ -59,7 +61,13 @@ export function SearchPage({ initialQuery }: SearchPageProps) {
     }
 
     return (
-      query.data.quotes.length + query.data.authors.length + query.data.themes.length
+      (query.data.quotes?.length ?? 0) +
+      (query.data.authors?.length ?? 0) +
+      (query.data.themes?.length ?? 0) +
+      (query.data.books?.length ?? 0) +
+      (query.data.ideas?.length ?? 0) +
+      (query.data.stories?.length ?? 0) +
+      (query.data.events?.length ?? 0)
     );
   }, [query.data]);
 
