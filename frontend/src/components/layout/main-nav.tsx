@@ -2,12 +2,13 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Library } from "lucide-react";
+import { Library, Search } from "lucide-react";
 
 import { ThemeToggle } from "@/components/theme/theme-toggle";
 import { Container } from "@/components/ui/container";
 import { NAV_ITEMS } from "@/constants/navigation";
 import { UserMenu } from "@/features/auth/components/user-menu";
+import { openCommandPalette } from "@/features/search/components/command-palette";
 import { cn } from "@/lib/utils";
 
 export function MainNav() {
@@ -42,6 +43,18 @@ export function MainNav() {
         </nav>
 
         <div className="flex items-center gap-2">
+          <button
+            type="button"
+            onClick={openCommandPalette}
+            className="flex items-center gap-2 rounded-lg border border-border bg-surface px-2.5 py-1.5 text-xs text-muted-foreground transition-colors hover:border-primary/50 hover:text-foreground"
+            title="Search library (Ctrl+K)"
+          >
+            <Search className="size-3.5" />
+            <span className="hidden sm:inline">Search…</span>
+            <kbd className="hidden sm:inline-flex items-center rounded border border-border/80 bg-background px-1.5 font-mono text-[10px]">
+              ⌘K
+            </kbd>
+          </button>
           <UserMenu />
           <ThemeToggle />
         </div>
