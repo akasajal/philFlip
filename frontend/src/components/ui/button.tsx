@@ -11,11 +11,13 @@ const buttonVariants = cva(
       variant: {
         default: "bg-primary text-primary-foreground hover:bg-primary/90",
         secondary: "bg-surface text-foreground hover:bg-surface-strong",
+        outline: "border border-border bg-transparent text-foreground hover:bg-surface hover:text-foreground",
         ghost: "text-muted-foreground hover:bg-surface hover:text-foreground",
       },
       size: {
         default: "h-10 px-4",
         sm: "h-9 px-3",
+        lg: "h-11 px-6 text-base",
         icon: "size-9",
       },
     },

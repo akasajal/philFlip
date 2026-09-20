@@ -5,6 +5,7 @@ import { ArrowLeft, Clock, Feather, Sparkles } from "lucide-react";
 
 import { EntityDetailPage } from "@/components/ui/entity-detail-page";
 import { ReadingBody, ReadingSectionTitle } from "@/components/ui/typography";
+import { SaveEntityButton } from "@/features/collections/components/save-entity-button";
 import { getStoryTradition } from "@/features/stories/components/story-card";
 import { useStory } from "@/features/stories/hooks/use-stories";
 import { cn } from "@/lib/utils";
@@ -39,7 +40,7 @@ export function StoryDetailPage({ slug }: StoryDetailPageProps) {
 
             {/* Header Section */}
             <header className="space-y-4 rounded-2xl border border-border/80 bg-card/60 p-6 sm:p-8 shadow-xs">
-              <div className="flex items-center justify-between gap-2">
+              <div className="flex flex-wrap items-center justify-between gap-2">
                 <span
                   className={cn(
                     "inline-flex items-center gap-1.5 rounded-full border px-3 py-0.5 text-xs font-semibold tracking-wide uppercase",
@@ -50,10 +51,19 @@ export function StoryDetailPage({ slug }: StoryDetailPageProps) {
                   <span>{label}</span>
                 </span>
 
-                <span className="inline-flex items-center gap-1 font-mono text-xs text-muted-foreground/80">
-                  <Clock className="size-3.5" />
-                  <span>{readTime} min read</span>
-                </span>
+                <div className="flex items-center gap-3">
+                  <span className="inline-flex items-center gap-1 font-mono text-xs text-muted-foreground/80">
+                    <Clock className="size-3.5" />
+                    <span>{readTime} min read</span>
+                  </span>
+                  <SaveEntityButton
+                    type="story"
+                    slug={slug}
+                    title={story.title}
+                    subtitle={label}
+                    size="sm"
+                  />
+                </div>
               </div>
 
               <div className="space-y-2">

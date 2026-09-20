@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { isAxiosError } from "axios";
+import { Eye, EyeOff, KeyRound, Loader2, Mail, User } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
 import { useAuth } from "@/features/auth/hooks/use-auth";
@@ -14,6 +15,7 @@ export function RegisterForm() {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [displayName, setDisplayName] = useState("");
+  const [showPassword, setShowPassword] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [isSubmitting, setIsSubmitting] = useState(false);
 
@@ -47,35 +49,43 @@ export function RegisterForm() {
   }
 
   return (
-    <div className="mx-auto max-w-sm space-y-8">
-      <div className="space-y-2 text-center">
-        <h1 className="text-2xl font-semibold">Create an account</h1>
+    <div className="w-full space-y-6">
+      <div className="space-y-2">
+        <h1 className="font-serif text-2xl font-bold tracking-tight text-foreground sm:text-3xl">
+          Create an account
+        </h1>
         <p className="text-sm text-muted-foreground">
-          Save quotes and build your reading history.
+          Join PhilFlip to build your reading history, track paradoxes, and curate your personal anthology.
         </p>
       </div>
 
-      <div className="rounded-md border border-border bg-background p-6">
-        <div className="space-y-4">
-          <div className="space-y-1.5">
-            <label className="text-sm font-medium" htmlFor="display-name">
-              Name{" "}
-              <span className="font-normal text-muted-foreground">(optional)</span>
-            </label>
+      <form onSubmit={handleSubmit} className="space-y-4">
+        {/* Name Field */}
+        <div className="space-y-1.5">
+          <label className="text-xs font-semibold uppercase tracking-wider text-muted-foreground" htmlFor="display-name">
+            Your Name <span className="font-normal text-muted-foreground/70">(optional)</span>
+          </label>
+          <div className="relative">
+            <User className="pointer-events-none absolute left-3 top-2.5 size-4 text-muted-foreground" />
             <input
               id="display-name"
               type="text"
               autoComplete="name"
               value={displayName}
               onChange={(e) => setDisplayName(e.target.value)}
-              className="w-full rounded-md border border-border bg-surface px-3 py-2 text-sm outline-none focus-visible:ring-2 focus-visible:ring-ring"
+              placeholder="Hypatia of Alexandria"
+              className="w-full rounded-lg border border-border bg-surface pl-9 pr-3 py-2 text-sm outline-none transition-all focus:border-primary focus:ring-2 focus:ring-primary/20"
             />
           </div>
+        </div>
 
-          <div className="space-y-1.5">
-            <label className="text-sm font-medium" htmlFor="email">
-              Email
-            </label>
+        {/* Email Field */}
+        <div className="space-y-1.5">
+          <label className="text-xs font-semibold uppercase tracking-wider text-muted-foreground" htmlFor="email">
+            Email Address
+          </label>
+          <div className="relative">
+            <Mail className="pointer-events-none absolute left-3 top-2.5 size-4 text-muted-foreground" />
             <input
               id="email"
               type="email"
@@ -83,49 +93,72 @@ export function RegisterForm() {
               required
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-              className="w-full rounded-md border border-border bg-surface px-3 py-2 text-sm outline-none focus-visible:ring-2 focus-visible:ring-ring"
+              placeholder="thinker@academy.org"
+              className="w-full rounded-lg border border-border bg-surface pl-9 pr-3 py-2 text-sm outline-none transition-all focus:border-primary focus:ring-2 focus:ring-primary/20"
             />
           </div>
+        </div>
 
-          <div className="space-y-1.5">
-            <label className="text-sm font-medium" htmlFor="password">
-              Password
-            </label>
+        {/* Password Field */}
+        <div className="space-y-1.5">
+          <label className="text-xs font-semibold uppercase tracking-wider text-muted-foreground" htmlFor="password">
+            Password
+          </label>
+          <div className="relative">
+            <KeyRound className="pointer-events-none absolute left-3 top-2.5 size-4 text-muted-foreground" />
             <input
               id="password"
-              type="password"
+              type={showPassword ? "text" : "password"}
               autoComplete="new-password"
               required
               minLength={8}
               value={password}
               onChange={(e) => setPassword(e.target.value)}
-              className="w-full rounded-md border border-border bg-surface px-3 py-2 text-sm outline-none focus-visible:ring-2 focus-visible:ring-ring"
+              placeholder="••••••••"
+              className="w-full rounded-lg border border-border bg-surface pl-9 pr-10 py-2 text-sm outline-none transition-all focus:border-primary focus:ring-2 focus:ring-primary/20"
             />
-            <p className="text-xs text-muted-foreground">At least 8 characters.</p>
+            <button
+              type="button"
+              onClick={() => setShowPassword(!showPassword)}
+              className="absolute right-2.5 top-2.5 text-muted-foreground transition-colors hover:text-foreground"
+              aria-label={showPassword ? "Hide password" : "Show password"}
+            >
+              {showPassword ? <EyeOff className="size-4" /> : <Eye className="size-4" />}
+            </button>
           </div>
-
-          {error ? (
-            <p role="alert" className="text-sm text-destructive">
-              {error}
-            </p>
-          ) : null}
-
-          <Button
-            type="button"
-            className="w-full"
-            disabled={isSubmitting}
-            onClick={handleSubmit}
-          >
-            {isSubmitting ? "Creating account…" : "Create account"}
-          </Button>
+          <p className="text-[11px] text-muted-foreground">Must be at least 8 characters.</p>
         </div>
-      </div>
 
-      <p className="text-center text-sm text-muted-foreground">
+        {error ? (
+          <div
+            role="alert"
+            className="rounded-lg border border-destructive/30 bg-destructive/10 p-3 text-xs font-medium text-destructive"
+          >
+            {error}
+          </div>
+        ) : null}
+
+        <Button
+          type="submit"
+          className="w-full font-medium"
+          disabled={isSubmitting}
+        >
+          {isSubmitting ? (
+            <span className="flex items-center gap-2">
+              <Loader2 className="size-4 animate-spin" />
+              <span>Creating account…</span>
+            </span>
+          ) : (
+            "Create account"
+          )}
+        </Button>
+      </form>
+
+      <p className="text-center text-xs text-muted-foreground">
         Already have an account?{" "}
         <Link
           href="/login"
-          className="font-medium text-foreground underline-offset-2 hover:underline"
+          className="font-semibold text-primary underline-offset-2 hover:underline"
         >
           Sign in
         </Link>

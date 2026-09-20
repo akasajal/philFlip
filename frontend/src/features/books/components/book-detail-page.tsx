@@ -9,6 +9,7 @@ import { EntityDetailPage } from "@/components/ui/entity-detail-page";
 import { ReadingBody, ReadingSectionTitle } from "@/components/ui/typography";
 import { useAuthor } from "@/features/authors/hooks/use-author";
 import { useBook } from "@/features/books/hooks/use-books";
+import { SaveEntityButton } from "@/features/collections/components/save-entity-button";
 import { formatHistoricalLifespan, formatHistoricalYear } from "@/lib/format-year";
 import { cn } from "@/lib/utils";
 
@@ -223,9 +224,18 @@ export function BookDetailPage({ slug }: BookDetailPageProps) {
                 <span className={cn("inline-flex items-center gap-1 rounded-full border px-3 py-0.5 text-xs font-semibold tracking-wide uppercase", era.badgeClass)}>
                   {era.label}
                 </span>
-                <span className="font-mono text-xs text-muted-foreground/70">
-                  FOLIO-#{book.id}
-                </span>
+                <div className="flex items-center gap-2">
+                  <span className="font-mono text-xs text-muted-foreground/70">
+                    FOLIO-#{book.id}
+                  </span>
+                  <SaveEntityButton
+                    type="book"
+                    slug={slug}
+                    title={book.title}
+                    subtitle={era.label}
+                    size="sm"
+                  />
+                </div>
               </div>
 
               <div className="space-y-2">

@@ -5,6 +5,7 @@ import { ArrowLeft, Lightbulb, Sparkles } from "lucide-react";
 
 import { EntityDetailPage } from "@/components/ui/entity-detail-page";
 import { ReadingBody, ReadingSectionTitle } from "@/components/ui/typography";
+import { SaveEntityButton } from "@/features/collections/components/save-entity-button";
 import { getIdeaCategory } from "@/features/ideas/components/idea-card";
 import { useIdea } from "@/features/ideas/hooks/use-ideas";
 import { cn } from "@/lib/utils";
@@ -34,7 +35,7 @@ export function IdeaDetailPage({ slug }: IdeaDetailPageProps) {
 
             {/* Header Section */}
             <header className="space-y-4 rounded-2xl border border-border/80 bg-card/60 p-6 sm:p-8 shadow-xs">
-              <div className="flex items-center justify-between gap-2">
+              <div className="flex flex-wrap items-center justify-between gap-2">
                 <span
                   className={cn(
                     "inline-flex items-center gap-1.5 rounded-full border px-3 py-0.5 text-xs font-semibold tracking-wide uppercase",
@@ -44,9 +45,18 @@ export function IdeaDetailPage({ slug }: IdeaDetailPageProps) {
                   <Icon className="size-3.5" />
                   <span>{label}</span>
                 </span>
-                <span className="font-mono text-xs text-muted-foreground/70">
-                  IDEA-#{idea.id}
-                </span>
+                <div className="flex items-center gap-2">
+                  <span className="font-mono text-xs text-muted-foreground/70">
+                    IDEA-#{idea.id}
+                  </span>
+                  <SaveEntityButton
+                    type="idea"
+                    slug={slug}
+                    title={idea.title}
+                    subtitle={label}
+                    size="sm"
+                  />
+                </div>
               </div>
 
               <div className="space-y-2">

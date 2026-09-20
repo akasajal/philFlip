@@ -9,6 +9,7 @@ import { ReadingBody, ReadingSectionTitle } from "@/components/ui/typography";
 import { getAuthorEraInfo } from "@/features/authors/components/author-card";
 import { AuthorTimeline } from "@/features/authors/components/author-timeline";
 import { useAuthorBooks } from "@/features/books/hooks/use-books";
+import { SaveEntityButton } from "@/features/collections/components/save-entity-button";
 import type { Author } from "@/features/authors/types/author";
 import { formatHistoricalLifespan, formatHistoricalYear } from "@/lib/format-year";
 import { cn } from "@/lib/utils";
@@ -74,18 +75,27 @@ export function AuthorDetail({ author }: AuthorDetailProps) {
 
         {/* Identity & Metadata */}
         <div className="flex-1 space-y-3">
-          <div className="flex flex-wrap items-center gap-2">
-            <span
-              className={cn(
-                "inline-flex items-center gap-1 rounded-full border px-3 py-0.5 text-xs font-semibold tracking-wide uppercase",
-                eraInfo.badgeClass,
-              )}
-            >
-              {eraInfo.label}
-            </span>
-            <span className="font-mono text-xs text-muted-foreground/70">
-              PHIL-#{author.id}
-            </span>
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <div className="flex items-center gap-2">
+              <span
+                className={cn(
+                  "inline-flex items-center gap-1 rounded-full border px-3 py-0.5 text-xs font-semibold tracking-wide uppercase",
+                  eraInfo.badgeClass,
+                )}
+              >
+                {eraInfo.label}
+              </span>
+              <span className="font-mono text-xs text-muted-foreground/70">
+                PHIL-#{author.id}
+              </span>
+            </div>
+            <SaveEntityButton
+              type="author"
+              slug={author.slug}
+              title={author.name}
+              subtitle={eraInfo.label}
+              size="sm"
+            />
           </div>
 
           <h1 className="font-serif text-3xl font-bold tracking-tight text-foreground sm:text-5xl">
