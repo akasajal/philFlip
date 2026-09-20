@@ -1,10 +1,5 @@
 export const NAV_ITEMS = [
   {
-    label: "Home",
-    href: "/",
-    status: "active",
-  },
-  {
     label: "Quotes",
     href: "/quotes",
     status: "active",
@@ -12,6 +7,26 @@ export const NAV_ITEMS = [
   {
     label: "Authors",
     href: "/authors",
+    status: "active",
+  },
+  {
+    label: "Ideas",
+    href: "/ideas",
+    status: "active",
+  },
+  {
+    label: "Books",
+    href: "/books",
+    status: "active",
+  },
+  {
+    label: "Stories",
+    href: "/stories",
+    status: "active",
+  },
+  {
+    label: "Timeline",
+    href: "/events",
     status: "active",
   },
   {
@@ -25,3 +40,4 @@ export const NAV_ITEMS = [
     status: "active",
   },
 ] as const;
+

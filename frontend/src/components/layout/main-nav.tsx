@@ -78,9 +78,9 @@ type NavItemProps = {
 
 function NavItem({ href, label, status, isActive }: NavItemProps) {
   const className = cn(
-    "inline-flex h-9 shrink-0 items-center rounded-md px-3 text-sm transition-colors outline-none focus-visible:ring-2 focus-visible:ring-ring",
+    "inline-flex h-9 shrink-0 items-center rounded-md px-2.5 lg:px-3 text-xs lg:text-sm font-medium transition-colors outline-none focus-visible:ring-2 focus-visible:ring-ring",
     isActive
-      ? "bg-surface text-foreground"
+      ? "bg-surface text-foreground shadow-xs font-semibold"
       : "text-muted-foreground hover:bg-surface hover:text-foreground",
     status === "coming-soon" && "cursor-not-allowed opacity-60 hover:bg-transparent",
   );
